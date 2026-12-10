@@ -7,9 +7,9 @@ import JoinUsPage from '@/app/(zh)/join/page'
 const content = {
   description_html: '<p>中文加入正文</p><p>中文加入补充</p>',
   description_html_en: '<p>English join body</p>',
-  wechat_qr: '/pic/join/qr.png',
+  donation_link: 'https://www.buymeacoffee.com/kiramyao',
   twitter_intro: '/pic/join/x.png',
-  twitter_url: 'https://x.example/kira',
+  twitter_url: 'https://x.com/kiraequal',
 }
 
 const links = [
@@ -36,14 +36,16 @@ describe('join page localized rendering', () => {
     expect(html).toContain('中文加入补充')
     expect(html).toContain('加入 KiraMyao Equal｜志愿者招募表')
     expect(html).toContain('>Open</span>')
-    expect(html).toContain('微信赞助')
+    expect(html).not.toContain('微信赞助')
+    expect(html).toContain('赞助支持')
     expect(html).toContain('关注 Twitter (X)')
     expect(html).toContain('>Open profile</a>')
     expect(html).toContain('href="https://forms.example/volunteer"')
     expect(html).toContain('src="/pic/join/forms.svg"')
-    expect(html).toContain('src="/pic/join/qr.png"')
+    expect(html).toContain('href="https://www.buymeacoffee.com/kiramyao"')
+    expect(html).toContain('https://img.buymeacoffee.com/button-api/?text=Buy me a rainbow&amp;emoji=🌈&amp;slug=kiramyao&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Poppins&amp;outline_colour=000000&amp;coffee_colour=ffffff')
     expect(html).toContain('src="/pic/join/x.png"')
-    expect(html).toContain('href="https://x.example/kira"')
+    expect(html).toContain('href="https://x.com/kiraequal"')
     expect(html).toContain('href="/"')
     expect(html).toContain('>Back to home</a>')
     expect(html).not.toContain('role="note"')

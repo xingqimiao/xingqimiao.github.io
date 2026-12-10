@@ -18,7 +18,7 @@ const ORGANIZATION = {
   name: 'KiraMyao Equal',
   url: BASE_URL,
   logo: `${BASE_URL}/pic/logo/Logo.png`,
-  sameAs: [String(globalConfig.twitter_url || 'https://X.com/KiraMyao')],
+  sameAs: [String(globalConfig.twitter_url || 'https://x.com/kiraequal')],
 } as const
 
 /** Homepage graph: Organization + WebSite. */

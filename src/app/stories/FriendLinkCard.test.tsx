@@ -21,8 +21,8 @@ const coveredLink: FriendLink = {
 const adLink: FriendLink = {
   id: 'ad-kiramyao',
   name: '承接个人网站设计',
-  url: 'https://x.com/KiraMyao',
-  note: '这是一个官方广告\n低成本建站服务，欢迎前往kiramyao推特联系我们。',
+  url: 'https://x.com/kiraequal',
+  note: '这是一个官方广告\n低成本建站服务，欢迎前往kiraequal推特联系我们。',
 }
 
 describe('FriendLinkCard', () => {
@@ -81,7 +81,7 @@ describe('FriendLinkCard', () => {
 
     expect(html).toContain('friend-card--flipped')
     expect(html).toContain('这是一个官方广告')
-    expect(html).toContain('低成本建站服务，欢迎前往kiramyao推特联系我们。')
+    expect(html).toContain('低成本建站服务，欢迎前往kiraequal推特联系我们。')
     expect(html).toContain('whitespace-pre-line')
     expect(html).not.toContain('即将离开本站，前往外部链接')
     expect(html).not.toContain('x.com')

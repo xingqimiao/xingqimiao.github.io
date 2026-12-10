@@ -13,7 +13,7 @@ import { useGSAP } from "@gsap/react";
 type JoinContent = {
   description_html: string;
   description_html_en?: string;
-  wechat_qr?: string;
+  donation_link?: string;
   twitter_intro?: string;
   twitter_url?: string;
 };
@@ -32,9 +32,9 @@ const joinCopy = {
   title: "加入我们，让改变发生",
   defaultEntryLabel: "打开入口",
   open: "Open",
-  sponsorTitle: "微信赞助",
-  sponsorDescription: "扫码支持项目持续维护与更新。",
-  sponsorAlt: "微信赞助二维码",
+  sponsorTitle: "赞助支持",
+  sponsorDescription: "支持项目持续维护与更新。",
+  sponsorAlt: "Buy me a rainbow",
   twitterTitle: "关注 Twitter (X)",
   twitterDescription: "获取最新动态，也可以直接通过主页与我们联系。",
   twitterAlt: "Twitter 简介预览截图",
@@ -144,7 +144,7 @@ export default function JoinClient({
         </div>
 
         <div className="fade-in grid w-full grid-cols-1 gap-8 md:grid-cols-[minmax(280px,0.72fr)_minmax(0,1.28fr)]">
-          {content.wechat_qr && (
+          {content.donation_link && (
             <section className="flex flex-col rounded-[28px] border border-black/10 bg-white p-6 transition-all hover:scale-[1.01]">
               <div>
                 <h2 className="mb-3 text-title-large font-semibold text-text-main">{copy.sponsorTitle}</h2>
@@ -152,8 +152,18 @@ export default function JoinClient({
                   {copy.sponsorDescription}
                 </p>
               </div>
-              <div className="mt-auto aspect-square w-full overflow-hidden rounded-[22px] border border-black/5 bg-[#f5f5f7] p-4">
-                <img src={content.wechat_qr} alt={copy.sponsorAlt} className="h-full w-full object-contain" />
+              <div className="mt-auto flex min-h-[160px] w-full items-center justify-center rounded-[22px] border border-black/5 bg-[#f5f5f7] p-6">
+                <a
+                  href={content.donation_link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex transition-transform hover:scale-105"
+                >
+                  <img
+                    src="https://img.buymeacoffee.com/button-api/?text=Buy me a rainbow&emoji=🌈&slug=kiramyao&button_colour=FFDD00&font_colour=000000&font_family=Poppins&outline_colour=000000&coffee_colour=ffffff"
+                    alt={copy.sponsorAlt}
+                  />
+                </a>
               </div>
             </section>
           )}

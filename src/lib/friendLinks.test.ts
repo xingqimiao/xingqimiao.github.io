@@ -46,7 +46,7 @@ describe('filterFriendLinks', () => {
 })
 
 describe('placeFriendLinkAd', () => {
-  const ad: FriendLink = { id: 'ad-kiramyao', name: '承接个人网站设计', url: 'https://x.com/KiraMyao' }
+  const ad: FriendLink = { id: 'ad-kiramyao', name: '承接个人网站设计', url: 'https://x.com/kiraequal' }
   const mk = (n: number): FriendLink[] =>
     Array.from({ length: n }, (_, i) => ({ id: `l${i}`, name: `站点${i}`, url: `https://example.com/${i}` }))
 
