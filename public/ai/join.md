@@ -20,7 +20,7 @@ KiraEqual 为独立运营的公益项目，不代表任何政府、社会组织�
 - 加入 KiraMyao Equal｜志愿者招募表 (Google Forms): https://forms.gle/yJY2ZnawLLdgPnws7
 
 - 联系与关注: https://x.com/kiraequal
-- 支持项目: https://www.buymeacoffee.com/kiramyao
+- 支持项目: https://ko-fi.com/kiramyao
 
 
 

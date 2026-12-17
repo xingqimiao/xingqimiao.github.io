@@ -7,7 +7,7 @@ import JoinUsPage from '@/app/(zh)/join/page'
 const content = {
   description_html: '<p>中文加入正文</p><p>中文加入补充</p>',
   description_html_en: '<p>English join body</p>',
-  donation_link: 'https://www.buymeacoffee.com/kiramyao',
+  donation_link: 'https://ko-fi.com/kiramyao',
   twitter_intro: '/pic/join/x.png',
   twitter_url: 'https://x.com/kiraequal',
 }
@@ -42,8 +42,9 @@ describe('join page localized rendering', () => {
     expect(html).toContain('>Open profile</a>')
     expect(html).toContain('href="https://forms.example/volunteer"')
     expect(html).toContain('src="/pic/join/forms.svg"')
-    expect(html).toContain('href="https://www.buymeacoffee.com/kiramyao"')
-    expect(html).toContain('https://img.buymeacoffee.com/button-api/?text=Buy me a rainbow&amp;emoji=🌈&amp;slug=kiramyao&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Poppins&amp;outline_colour=000000&amp;coffee_colour=ffffff')
+    expect(html).toContain('href="https://ko-fi.com/kiramyao"')
+    expect(html).toContain('Support on Ko-fi')
+    expect(html).not.toContain('buymeacoffee')
     expect(html).toContain('src="/pic/join/x.png"')
     expect(html).toContain('href="https://x.com/kiraequal"')
     expect(html).toContain('href="/"')

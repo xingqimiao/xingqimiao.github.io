@@ -34,7 +34,7 @@ const joinCopy = {
   open: "Open",
   sponsorTitle: "赞助支持",
   sponsorDescription: "支持项目持续维护与更新。",
-  sponsorAlt: "Buy me a rainbow",
+  sponsorLabel: "Support on Ko-fi",
   twitterTitle: "关注 Twitter (X)",
   twitterDescription: "获取最新动态，也可以直接通过主页与我们联系。",
   twitterAlt: "Twitter 简介预览截图",
@@ -157,12 +157,24 @@ export default function JoinClient({
                   href={content.donation_link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex transition-transform hover:scale-105"
+                  className="inline-flex items-center gap-2.5 rounded-full bg-[#29abe0] px-6 py-3 text-label-large font-semibold text-white shadow-sm transition-all hover:scale-105 hover:bg-[#1f9bce]"
                 >
-                  <img
-                    src="https://img.buymeacoffee.com/button-api/?text=Buy me a rainbow&emoji=🌈&slug=kiramyao&button_colour=FFDD00&font_colour=000000&font_family=Poppins&outline_colour=000000&coffee_colour=ffffff"
-                    alt={copy.sponsorAlt}
-                  />
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    className="h-5 w-5 shrink-0"
+                    fill="none"
+                  >
+                    <path
+                      d="M4 6.5C4 5.67 4.67 5 5.5 5H16.5C17.33 5 18 5.67 18 6.5V8H19.25C20.77 8 22 9.23 22 10.75C22 12.27 20.77 13.5 19.25 13.5H18V14C18 16.76 15.76 19 13 19H9C6.24 19 4 16.76 4 14V6.5ZM18 9.75V11.75H19.25C19.8 11.75 20.25 11.3 20.25 10.75C20.25 10.2 19.8 9.75 19.25 9.75H18Z"
+                      fill="currentColor"
+                    />
+                    <path
+                      d="M11 15.2C11 15.2 8.2 13.45 8.2 11.35C8.2 10.42 8.92 9.7 9.82 9.7C10.35 9.7 10.78 9.96 11 10.33C11.22 9.96 11.65 9.7 12.18 9.7C13.08 9.7 13.8 10.42 13.8 11.35C13.8 13.45 11 15.2 11 15.2Z"
+                      fill="#ff5e5b"
+                    />
+                  </svg>
+                  <span>{copy.sponsorLabel}</span>
                 </a>
               </div>
             </section>
